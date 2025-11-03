@@ -7,7 +7,6 @@ import About from './components/About';
 import Contact from './components/Contact';
 
 function App() {
-  // We will store project data here. This makes it easy to manage and map over.
   const projects = [
     {
       id: 1,
