@@ -4,7 +4,7 @@ const Header = () => {
   return (
     <header className="header">
       <nav className="nav">
-        <div className="logo">Your Name</div>
+        <div className="logo">MY PORTFOLIO</div>
         <ul className="nav-links">
           <li><a href="#projects">Projects</a></li>
           <li><a href="#about">About</a></li>
